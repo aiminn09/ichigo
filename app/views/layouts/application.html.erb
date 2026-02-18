@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Ichigo</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag 'application', media: 'all', 'data-turbolinks-track': 'reload' %>
+    <%#= javascript_pack_tag 'application', 'data-turbolinks-track': 'reload' %>
+    <%= javascript_importmap_tags %>
+
+  </head>
+
+  <body>
+      <header>
+  <h1>Strawberry　Pallette</h1>
+  <div class="header-list">
+    <ul>
+      <li><%= link_to "ホーム", strawberries_path %></li>
+   
+
+      <% if user_signed_in? %>
+        <li><%= link_to "マイページ", user_path(current_user.id) %></li>
+       
+
+<li>
+  <%= link_to "ログアウト",
+              destroy_user_session_path,
+              data: { turbo_method: :delete } %>
+</li>
+
+
+      <% else %>
+        <li><%= link_to "ログイン", new_user_session_path %></li>
+        <li><%= link_to "新規登録", new_user_registration_path %></li>
+      <% end %>
+
+    </ul>
+  </div>
+</header>
+
+    <main>
+      <%= yield %>
+    </main>
+    <footer>
+      <p>Copyright © GeekSalon All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
+
+

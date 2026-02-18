@@ -1,0 +1,18 @@
+<div class="strawberry-show-page">
+<div class="plaid"></div>
+<div class="cstm-box-tape">
+  <div class="box-title">いちご詳細</div>
+
+  <div class="box-content">
+    <p><strong>品種：</strong><%= @strawberry.ichigonohinshu %></p>
+    <p><strong>甘さ：</strong><%= @strawberry.amasa %></p>
+    <p><strong>おすすめアレンジ：</strong><%= @strawberry.osusumearenji %></p>
+    <p><strong>作り方：</strong><%= @strawberry.tukurikata %></p>
+    <p><strong>投稿日：</strong><%= @strawberry.created_at.strftime("%Y/%m/%d") %></p>
+
+    <div class="detail-buttons">
+      <%= link_to "一覧へ戻る", strawberries_path, class: "btn" %>
+      <%= link_to "編集", edit_strawberry_path(@strawberry), class: "btn edit-btn" %>
+    </div>
+  </div>
+</div>

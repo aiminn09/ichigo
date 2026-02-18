@@ -1,0 +1,49 @@
+<div class="strawberry-edit-page">
+  <div class="form-wrapper">
+    <div class="plaid"></div>
+
+    <div class="form-card">
+      <h2 class="form-title">編集フォーム</h2>
+
+      <%= form_with model: @strawberry, local: true, data: { turbo: false } do |f| %>
+
+        <div class="form-group">
+          <%= f.label :ichigonohinshu, "いちごの品種" %>
+          <%= f.text_field :ichigonohinshu %>
+        </div>
+
+        <div class="form-group">
+          <%= f.label :amasa, "甘さ" %>
+          <%= f.select :amasa,
+            [["甘い", "甘い"],
+             ["普通", "普通"],
+             ["甘酸っぱい", "甘酸っぱい"]],
+            include_blank: "選択して下さい" %>
+        </div>
+
+        <div class="form-group">
+          <%= f.label :osusumearenji, "おすすめアレンジ" %>
+          <%= f.text_field :osusumearenji %>
+        </div>
+
+        <div class="form-group">
+          <%= f.label :tukurikata, "作り方" %>
+          <%= f.text_area :tukurikata %>
+        </div>
+
+        <div class="form-group">
+          <%= f.label :image, "画像" %>
+          <%= f.file_field :image %>
+        </div>
+
+        <div class="form-button">
+          <%= f.submit "更新する" %>
+        </div>
+
+      <% end %>
+
+      <%= link_to "詳細へ戻る", strawberry_path(@strawberry) %>
+
+    </div>
+  </div>
+</div>

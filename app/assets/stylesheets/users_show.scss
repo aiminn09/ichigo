@@ -1,0 +1,82 @@
+.box25{
+    position: relative;
+    background: #fff0cd;
+    box-shadow: 0px 0px 0px 5px #fff0cd;
+    border: dashed 2px white;
+    padding: 0.2em 0.5em;
+    color: #454545;
+}
+.box25:after{
+    position: absolute;
+    content: '';
+    right: -7px;
+    top: -7px;
+    border-width: 0 15px 15px 0;
+    border-style: solid;
+    border-color: #ffdb88 #fff #ffdb88;
+    box-shadow: -1px 1px 1px rgba(0, 0, 0, 0.15);
+}
+.box25 p {
+    margin: 0; 
+    padding: 0;
+}
+
+.post-card {
+  background-color: #ffe1e1;
+  border: 10px solid #c7e1d0;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.post-card:hover {
+  transform: scale(1.02);
+  transition: 0.3s;
+}
+
+
+h2{
+ position:relative;
+ display:inline-block;
+ height:40px;
+ margin-left:40px;
+ padding:1rem 2rem;
+ color:white;
+ background:#3d62a1;
+}
+
+h2:before{
+ position:absolute;
+ top:0;
+ left:-40px;
+ content:'';
+ border-width:36px 40px 36px 0;
+ border-style:solid;
+ border-color:transparent #f7f0ce transparent transparent;
+}
+
+h2:after{
+ position:absolute;
+ top: calc(50% - 7px);
+ left:-10px;
+ width:15px;
+ height:15px;
+ content:'';
+ border-radius:50%;
+ background:white;
+}
+
+.mypage-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;   // 上下に余白＋中央寄せ
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+.box25 {
+  margin-bottom: 40px;
+}

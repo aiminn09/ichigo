@@ -1,0 +1,78 @@
+
+
+  
+<%= form_for(@perfume, class: 'form-horizontal', role: 'form') do |f| %>
+            <div class="container-sindan">
+                <div class="row">
+                    <div class="col-12">
+                        <p>Question1. 甘さと酸味、どちらが好き？</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.radio_button :question1, "1" %>とにかく甘い</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.radio_button :question1, "2" %>甘さと酸味のバランス</p>
+                    </div>
+                     <div class="col-6">
+                        <p><%= f.radio_button :question1, "3" %>さっぱりした酸味</p>
+                    </div>
+                     <div class="col-6">
+                        <p><%= f.radio_button :question1, "4" %>香りや風味を重視</p>
+                    </div>
+
+                    <div class="col-12">
+                        <p>Question2. いちごを食べるシーンは？</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.radio_button :question2, "1" %>ご褒美・特別な日に</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.radio_button :question2, "2" %>普段のおやつ</p>
+                    </div>
+                     <div class="col-6">
+                        <p><%= f.radio_button :question2, "3" %>ケーキやスイーツに</p>
+                    </div>
+                     <div class="col-6">
+                        <p><%= f.radio_button :question2, "4" %>そのままシンプルに</p>
+                    </div>
+
+
+
+                    <div class="col-12">
+                        <p>Question3. 新しいものと定番、どっち派？</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.radio_button :question3, "1" %>王道・有名が安心</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.radio_button :question3, "2" %>定番だけど個性も欲しい</p>
+                    </div>
+                     <div class="col-6">
+                        <p><%= f.radio_button :question3, "3" %>ちょっと珍しいもの</p>
+                    </div>
+                     <div class="col-6">
+                        <p><%= f.radio_button :question3, "4" %>新品種・話題性重視</p>
+                    </div>
+
+                    <div class="col-12">
+                        <p>Question4. 見た目はどれくらい重要？</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.radio_button :question4, "1" %>とても重要</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.radio_button :question4,  "2" %>そこそこ重要</p>
+                    </div>
+                     <div class="col-6">
+                        <p><%= f.radio_button :question4,  "3" %>味が良ければOK</p>
+                    </div>
+                     <div class="col-6">
+                        <p><%= f.radio_button :question4,  "4" %>あまり気にしない</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="sindanbotan">
+                <%= f.submit "post" %>
+            </div>
+<% end %>

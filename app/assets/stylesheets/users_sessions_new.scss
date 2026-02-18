@@ -1,0 +1,23 @@
+.box-design11 {
+  margin: 20px auto;
+  padding: 20px;
+  background: #b2d3e4;
+  box-shadow: 0 0 0 10px #b2d3e4;
+  border: 2px dashed #fff;
+}
+
+.login-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;   // 横中央
+  align-items: center;       // 縦中央
+  padding: 40px 20px;        // 外側余白
+}
+
+.login-card {
+  width: 600px;
+  background-color: #f7d9d9;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}

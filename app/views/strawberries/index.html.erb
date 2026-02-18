@@ -1,0 +1,88 @@
+<div class="top-wrapper">
+
+  <!-- 検索 -->
+  <div class="search-area">
+  <h1>投稿を検索</h1>
+  
+</div>
+
+    <div class="search-box">
+      <%= form_tag({controller:"strawberries", action:"index"}, method: :get) do %>
+        <%= text_field_tag :search, nil, class: "search-input" %>
+        <%= submit_tag "検索する", class: "search-btn" %>
+      <% end %>
+    </div>
+  </div>
+
+  <!-- メニュー -->
+
+<div class="menu-area">
+  <%= link_to "新規投稿へ", new_strawberry_path, class: "btn-circle-stitch" %>
+
+  <%= link_to "診断へ！",
+      { controller: "perfumes", action: "new" },
+      class: "btn-circle-stitch" %>
+
+  <% if user_signed_in? %>
+    <%= link_to "マイページへ",
+        user_path(current_user.id),
+        class: "btn-circle-stitch" %>
+  <% end %>
+</div>
+
+
+  <!-- 投稿一覧 -->
+  <div class="list-area">
+  <h1>投稿一覧</h1>
+  </div>
+
+    <div class="card-wrapper">
+      <% @strawberries.each do |strawberry| %>
+        <div class="card">
+
+          <p class="email"><%= strawberry.user.email %></p>
+
+          <p>品種：<%= strawberry.ichigonohinshu %></p>
+          <p>甘さ：<%= strawberry.amasa %></p>
+          <p>おすすめアレンジ：<%= strawberry.osusumearenji %></p>
+          <p>作り方：<%= strawberry.tukurikata %></p>
+
+          <% if strawberry.image.attached? %>
+            <%= image_tag strawberry.image, size: "250x200", class: "card-image" %>
+          <% end %>
+
+          <p>
+            投稿者：
+            <%= link_to strawberry.user.name,
+                user_path(strawberry.user.id) %>
+          </p>
+
+          <div class="card-buttons">
+            <%= link_to "詳細へ",
+                strawberry_path(strawberry),
+                class: "detail-btn" %>
+
+            <%= link_to "編集する",
+                edit_strawberry_path(strawberry),
+                class: "edit-btn" %>
+
+            <%= link_to "削除",
+                strawberry_path(strawberry),
+                data: { turbo_method: :delete, turbo_confirm: "本当に削除しますか？" },
+                class: "delete-btn" %>
+          </div>
+
+        </div>
+      <% end %>
+    </div>
+  </div>
+
+  <% if user_signed_in? %>
+    <div class="logout">
+      <%= button_to "ログアウト",
+          destroy_user_session_path,
+          method: :delete %>
+    </div>
+  <% end %>
+
+</div>

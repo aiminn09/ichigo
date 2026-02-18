@@ -1,0 +1,78 @@
+
+.cstm-box-tape {
+  position: relative;
+  background: #fff;
+  padding: 40px 30px 30px;
+  margin: 0 auto;
+  width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.strawberry-show-page {
+  min-height: 100vh;
+  padding: 60px 0;
+}
+
+
+.box-title {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+
+  background: rgba(255, 255, 200, 0.7);
+  padding: 12px 35px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.box-content p {
+  margin-bottom: 15px;
+}
+
+.detail-buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 6px 14px;
+  background: #f19eb0;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+.edit-btn {
+  background: #f2a8d8;
+}
+
+
+body {
+  margin: 0;
+}
+
+.strawberry-show-page {
+  min-height: 100vh;
+  padding: 80px 0;   /* ← ここが余白 */
+  
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(137, 179, 250, 0.5),
+      rgba(137, 179, 250, 0.5) 30px,
+      transparent 30px,
+      transparent 60px
+    ),
+    repeating-linear-gradient(
+      to right,
+      rgba(137, 179, 250, 0.5),
+      rgba(137, 179, 250, 0.5) 30px,
+      transparent 30px,
+      transparent 60px
+    );
+
+  background-color: white;
+}

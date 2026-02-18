@@ -1,0 +1,70 @@
+
+/* 全体中央寄せ */
+
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+
+/* カード */
+.form-card {
+  width: 600px;
+  background-color: #b9e8d4;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* タイトル */
+.form-title {
+  margin-bottom: 30px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* フォーム */
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: none;
+}
+
+/* ボタン */
+.form-button input {
+  width: 120px;
+  padding: 6px;
+}
+
+body {
+  margin: 0;
+}
+
+.strawberry-new-page {
+  min-height: 100vh;
+
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(255, 77, 77, 0.5),
+      rgba(255, 77, 77, 0.5) 30px,
+      transparent 30px,
+      transparent 60px
+    ),
+    repeating-linear-gradient(
+      to right,
+      rgba(255, 77, 77, 0.5),
+      rgba(255, 77, 77, 0.5) 30px,
+      transparent 30px,
+      transparent 60px
+    );
+
+  background-color: white;
+}

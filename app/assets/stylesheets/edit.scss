@@ -1,0 +1,103 @@
+.fukidashi-02-02 {
+  display: grid;
+  place-items: center;
+  width: 150px;
+  height: 150px;
+  color: #ffffff;
+  border-radius: 100% 100% 0 100%; /* 右下以外に角丸を指定 */
+  background-color: #f7c1c1;
+}
+
+
+
+
+.mybox1-wrapper{
+  display: flex;
+  justify-content: center;
+  padding: 0px 0;
+}
+
+
+.mybox1{
+	border: 1px solid #ef858c;	/* 線の太さ・種類・色 */
+	border-radius: 5px;
+	padding: 50px 10px 10px 10px;	/* 内側の余白 上・右・左・下 */
+	position: relative;
+	z-index: 0;
+    width: 600px;
+    height: 200px;
+    max-width: 800px;
+    background-color: #ffffff;
+    font-size: 18px;
+}
+.mybox1:before{
+	background-color: #ef858c;	/* タイトル部分背景色 */
+	border-radius: 5px 5px 0px 0px;
+	color: #fff;	/* タイトル部分文字色 */
+	content: '♡';
+	height: 25px;	/* タイトル部分高さ */
+	padding: 5px 10px;
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 2;
+}
+.mybox1:after {
+	border-style: solid;
+	border-width: 10px 10px 0 10px;
+	border-color: #ef858c transparent transparent transparent;	/* 吹き出し三角部分の色 */
+	content: "";
+	position: absolute;
+	top: 35px;
+	left: 10px;
+	width: 0px;
+	height: 0px;
+	z-index: 1;}
+
+body {
+  margin: 0;
+}
+
+
+.strawberry-edit-page {
+  min-height: 100vh;
+  padding: 80px 0;   /* ← ここが余白 */
+  
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(137, 179, 250, 0.5),
+      rgba(137, 179, 250, 0.5) 30px,
+      transparent 30px,
+      transparent 60px
+    ),
+    repeating-linear-gradient(
+      to right,
+      rgba(137, 179, 250, 0.5),
+      rgba(137, 179, 250, 0.5) 30px,
+      transparent 30px,
+      transparent 60px
+    );
+
+
+  background-color: white;
+}
+
+/* ===== 編集ページ専用カラー ===== */
+
+.strawberry-edit-page .form-card {
+  background: #e8f8f5;   /* 薄ミント */
+}
+
+.strawberry-edit-page .form-title {
+  color: #16a085;        /* 濃いミント */
+}
+
+.strawberry-edit-page .form-button input {
+  background: #16a085;
+}
+
+.strawberry-edit-page .form-button input:hover {
+  background: #138d75;
+}
