@@ -1,21 +1,9 @@
+<div class="strawberry-index-page">
 <div class="top-wrapper">
 
-  <!-- 検索 -->
-  <div class="search-area">
-  <h1>投稿を検索</h1>
-  
-</div>
-
-    <div class="search-box">
-      <%= form_tag({controller:"strawberries", action:"index"}, method: :get) do %>
-        <%= text_field_tag :search, nil, class: "search-input" %>
-        <%= submit_tag "検索する", class: "search-btn" %>
-      <% end %>
-    </div>
-  </div>
 
   <!-- メニュー -->
-
+<div class="menu-visual">
 <div class="menu-area">
   <%= link_to "新規投稿へ", new_strawberry_path, class: "btn-circle-stitch" %>
 
@@ -29,11 +17,33 @@
         class: "btn-circle-stitch" %>
   <% end %>
 </div>
+</div>
+
+
+  <!-- 検索 -->
+  <div class="search-area">
+ <div class="custom-h2">
+  投稿を検索
+</div>
+
+  
+</div>
+
+
+    <div class="search-box">
+      <%= form_tag({controller:"strawberries", action:"index"}, method: :get) do %>
+        <%= text_field_tag :search, nil, class: "search-input" %>
+        <%= submit_tag "検索する", class: "search-btn" %>
+      <% end %>
+    </div>
+  </div>
+
 
 
   <!-- 投稿一覧 -->
   <div class="list-area">
-  <h1>投稿一覧</h1>
+<div class="custom-h2">
+ 投稿一覧
   </div>
 
     <div class="card-wrapper">
@@ -86,3 +96,4 @@
   <% end %>
 
 </div>
+ </div>

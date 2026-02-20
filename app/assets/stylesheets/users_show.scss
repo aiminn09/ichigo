@@ -43,7 +43,7 @@ h2{
  margin-left:40px;
  padding:1rem 2rem;
  color:white;
- background:#3d62a1;
+ background:#a3d1f1;
 }
 
 h2:before{
@@ -79,4 +79,94 @@ h1, h2 {
 
 .box25 {
   margin-bottom: 40px;
+}
+
+.mypage-bg {
+  background-color: #fff2f2;  /* 好きな色に変更OK */
+}
+
+
+/* リボン見出し */
+.result-ribbon {
+  position: relative;
+  display: inline-block;
+  height: 40px;
+  margin-left: 40px;
+  padding: 1rem 2rem;
+  color: white;
+  background: #b6d0ff;
+  font-size: 20px;
+}
+
+/* 左三角 */
+.result-ribbon:before {
+  position: absolute;
+  top: 0;
+  left: -40px;
+  content: '';
+  border-width: 36px 40px 36px 0;
+  border-style: solid;
+  border-color: transparent #f7f0ce transparent transparent;
+}
+
+/* 丸い部分 */
+.result-ribbon:after {
+  position: absolute;
+  top: calc(50% - 7px);
+  left: -10px;
+  width: 15px;
+  height: 15px;
+  content: '';
+  border-radius: 50%;
+  background: white;
+}
+
+/* 文章 */
+.result-box p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+/* 品種 */
+.variety {
+  font-weight: bold;
+  color: #d45b63;
+}
+
+.fukidashi-02-01 {
+  position: relative;
+  width: fit-content;
+  padding: 12px 20px;
+  color: #ffffff;
+  border-radius: 10px;
+  background-color: #a3d1f1;
+   margin-top: 50px;   /* 上にスペース */
+  margin-bottom: 30px; /* 下にスペース */
+}
+.fukidashi-02-01::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  z-index: -1;
+  width: 20px;
+  height: 12px;
+  transform: translateX(-50%);
+  box-sizing: border-box;
+  background-color: #a3d1f1;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+
+
+/* 投稿一覧の色 */
+.post-list {
+  background-color: #ffe1e1;  /* ピンク */
+  border: 10px solid #c7e1d0; /* ミント */
+}
+
+/* 診断結果の色 */
+.result-box {
+  background-color: #ffe1e1;  /* 水色 */
+  border: 10px solid #d0e1ff; /* ピンク枠 */
 }

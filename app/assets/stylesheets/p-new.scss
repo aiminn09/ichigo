@@ -1,0 +1,160 @@
+/* 全体中央寄せ */
+.sindan-wrapper {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+/* ===== 吹き出しボックス ===== */
+.mybox {
+  border: 2px solid #ef858c;
+  border-radius: 8px;
+  padding: 55px 20px 20px;
+  margin-bottom: 40px;
+  position: relative;
+  background: #fff;
+}
+
+/* タイトル部分 */
+.mybox:before {
+  background-color: #ef858c;
+  border-radius: 8px 8px 0 0;
+  color: #fff;
+  content: "";
+  height: 40px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+/* 三角 */
+.mybox:after {
+  border-style: solid;
+  border-width: 12px 12px 0 12px;
+  border-color: #ef858c transparent transparent transparent;
+  content: "";
+  position: absolute;
+  top: 40px;
+  left: 25px;
+}
+
+/* タイトル文字 */
+.question-title {
+  position: absolute;
+  top: 8px;
+  left: 20px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* 選択肢 */
+.option {
+  display: block;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option:hover {
+  background: #ffe6ea;
+}
+
+/* ラジオボタン余白 */
+.option input {
+  margin-right: 8px;
+}
+
+/* ボタンエリア */
+.sindanbotan {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* 送信ボタン */
+.submit-btn {
+  background: #ef858c;
+  color: #fff;
+  border: none;
+  padding: 14px 40px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #e46d75;
+  transform: scale(1.05);
+}
+
+
+@import url(https://fonts.googleapis.com/css?family=Nixie+One);
+
+.ribbon {
+  font-family: 'Nixie One', cursive;
+  font-size: 20px;
+ width: 50%;
+    
+ position: relative;
+ background: #99c6a6;
+ color: #fff;
+ text-align: center;
+ padding: 1em 2em; /* Adjust to suit */
+ margin: 2em auto 3em; /* Based on 24px vertical rhythm. 48px bottom margin - normally 24 but the ribbon 'graphics' take up 24px themselves so we double it. */
+z-index: 1; 
+}
+.ribbon:before, .ribbon:after {
+ content: "";
+ position: absolute;
+ display: block;
+ bottom: -1em;
+ border: 1.5em solid #99c6a6;
+ z-index: -1;
+}
+.ribbon:before {
+ left: -2em;
+ border-right-width: 1.5em;
+ border-left-color: transparent;
+}
+.ribbon:after {
+ right: -2em;
+ border-left-width: 1.5em;
+ border-right-color: transparent;
+  z-index: 0;
+}
+.ribbon-content:before, .ribbon-content:after {
+ content: "";
+ position: absolute;
+ display: block;
+ border-style: solid;
+ border-color: #569876 transparent transparent transparent;
+ bottom: -1em;
+  z-index: 0;
+}
+.ribbon-content:before {
+ left: 0;
+ border-width: 1em 0 0 1em;
+}
+.ribbon-content:after {
+ right: 0;
+ border-width: 1em 1em 0 0;
+}
+
+
+
+
+.strawberry-pnew-page {
+  background-color: #ffefef;  /* 好きな色 */
+  min-height: 100vh;          /* 画面いっぱいにする */
+  padding-bottom: 50px;
+  padding-top: 60px;   /* ← ここで下げる */
+}
+
+
+
+
+

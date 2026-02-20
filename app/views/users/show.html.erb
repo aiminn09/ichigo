@@ -1,4 +1,5 @@
 
+<body class="mypage-bg">
 <div class="mypage-container">
 <h2>マイページ</h2>
 <div class="box25">
@@ -13,11 +14,13 @@
 <% end %>
 
 
-<h2>ユーザーの投稿一覧</h2>
+<div class="fukidashi-02-01">
+  <div>ユーザーの投稿一覧</div>
+</div>
 
 <% @user.strawberries.each do |t| %>
-  <div class="post-card">
 
+<div class="post-card post-list">
     <p>品種：<%= t.ichigonohinshu %></p>
     <p>甘さ：<%= t.amasa %></p>
     <p>おすすめアレンジ：<%= t.osusumearenji %></p>
@@ -27,34 +30,45 @@
   </div>
 <% end %>
 
+<div class="fukidashi-02-01">
+  <div>診断結果</div>
+</div>
+
+
 <% @user.perfumes.each do |t| %>
 
-  <% if t.result_type == "A" %>
-    <h6>甘さ重視タイプ</h6>
-    <p>とにかく甘くて濃厚ないちごが好きなあなた。</p>
-    <p>ご褒美スイーツや特別な日にぴったりです。</p>
-    <p>あまおう・とちおとめ・紅ほっぺ・さちのか</p>
+  <div class="post-card result-box">
 
-  <% elsif t.result_type == "B" %>
-    <h6>バランスタイプ</h6>
-    <p>甘さと酸味のバランスを大切にする堅実派。</p>
-    <p>毎日食べても飽きない王道いちごが相性◎</p>
-    <p>章姫・ゆめのか・恋みのり・女峰</p>
+    <% if t.result_type == "A" %>
+    
+        甘さ重視タイプ  
+      <p>とにかく甘くて濃厚ないちごが好きなあなた。</p>
+      <p>ご褒美スイーツや特別な日にぴったりです。</p>
+      <p class="variety">あまおう・とちおとめ・紅ほっぺ・さちのか</p>
 
-  <% elsif t.result_type == "C" %>
-    <h6>酸味タイプ</h6>
-    <p>さっぱりした酸味を楽しみたい大人派。</p>
-    <p>産地や季節の違いも楽しめるタイプです。</p>
-    <p>まりひめ・やよいひめ・さがほのか・越後姫・あすかルビー</p>
+    <% elsif t.result_type == "B" %>
+    バランスタイプ
+      <p>甘さと酸味のバランスを大切にする堅実派。</p>
+      <p>毎日食べても飽きない王道いちごが相性◎</p>
+      <p class="variety">章姫・ゆめのか・恋みのり・女峰</p>
 
-  <% elsif t.result_type == "D" %>
-    <h6>見た目・話題性タイプ</h6>
-    <p>直感とワクワクを大切にするあなた。</p>
-    <p>SNS映え・珍しさ重視のいちごが◎</p>
-    <p>淡雪・パールホワイト・いばらキッス・もういっこ・スカイベリー</p>
+    <% elsif t.result_type == "C" %>
+     酸味タイプ 
+      <p>さっぱりした酸味を楽しみたい大人派。</p>
+      <p>産地や季節の違いも楽しめるタイプです。</p>
+      <p class="variety">まりひめ・やよいひめ・さがほのか・越後姫・あすかルビー</p>
 
-  <% end %>
+    <% elsif t.result_type == "D" %>
+     見た目・話題性タイプ
+      <p>直感とワクワクを大切にするあなた。</p>
+      <p>SNS映え・珍しさ重視のいちごが◎</p>
+      <p class="variety">淡雪・パールホワイト・いばらキッス・もういっこ・スカイベリー</p>
+    <% end %>
+
+  </div>
 
 <% end %>
 
-<%= link_to "Tweet一覧に戻る", strawberries_path %>
+<%= link_to "ホームに戻る", strawberries_path %>
+ </div>
+</body>

@@ -3,7 +3,11 @@
     <div class="plaid"></div>
 
     <div class="form-card">
-      <h2 class="form-title">編集フォーム</h2>
+      <div class="box15">
+    <p>投稿フォーム</p>
+</div>
+
+
 
       <%= form_with model: @strawberry, local: true, data: { turbo: false } do |f| %>
 
@@ -42,7 +46,9 @@
 
       <% end %>
 
-      <%= link_to "詳細へ戻る", strawberry_path(@strawberry) %>
+     
+
+<%= link_to "ホームに戻る", strawberries_path %>
 
     </div>
   </div>

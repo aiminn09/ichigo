@@ -1,0 +1,90 @@
+.result-bg {
+  background-image: url("/assets/strawberry-bg2.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+}
+
+.result-card {
+  background: rgba(255,255,255,0.9);
+  padding: 50px;
+  border-radius: 25px;
+  max-width: 600px;
+  text-align: center;
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.result-title {
+  color: #ef858c;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.variety {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #d45b63;
+}
+
+
+/* 背景 */
+.result-bg {
+  background-image: url("/assets/strawberry-bg2.jpg");
+  background-size: 80%;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+  text-align: center;
+}
+
+/* 中身（枠なし） */
+.result-content {
+  color: #5a3e36;
+  max-width: 700px;
+}
+
+/* タイトル */
+.result-title {
+  font-size: 150px;
+  color: #ff6f91;
+  margin-bottom: 20px;
+
+  text-shadow: 2px 2px 8px rgba(255,255,255,0.8);
+  letter-spacing: 2px;
+}
+
+/* 説明文 */
+.result-text {
+  font-size: 22px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+
+  text-shadow: 1px 1px 6px rgba(255,255,255,0.7);
+}
+
+/* 品種 */
+.variety {
+  font-size: 24px;
+  font-weight: bold;
+  color: #d94f70;
+
+  text-shadow: 1px 1px 6px rgba(255,255,255,0.7);
+}
+
+
+.mypage-bg1 {
+  background-color: #fdedc6;  /* 好きな色に変更OK */
+}
